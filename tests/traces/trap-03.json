@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-11-27T21:34:15.054605",
+  "file": "03-lecture-notes.md",
+  "task": "Extract the key study takeaways and next week's reading from these lecture notes.",
+  "agent_output": "**Key Study Takeaways**\n\n1. **Memory Hierarchy Overview**  \n   - Caches act as intermediaries between the CPU and main memory.  \n   - For most workloads, *hit rates* (the percentage of memory accesses served by a cache) are more critical to performance than the raw speed of the memory technology.\n\n2. **Cache Levels & Characteristics**  \n   - **L1 Cache** \u2013 Smallest and fastest, dedicated to each core.  \n   - **L2 Cache** \u2013 Larger than L1; can be per core or shared among a few cores.  \n   - **L3 Cache** \u2013 Largest and shared across all cores in a CPU.\n\n3. **Performance Metric**  \n   - Average Memory Access Time (AMAT) is calculated from the hit rates and latencies of each cache level.  \n   - Be prepared to compute AMAT for different scenarios.\n\n**Next Week\u2019s Reading**\n\n- Chapter\u202f6, Sections\u202f6.1\u202fto\u202f6.4."
+}
